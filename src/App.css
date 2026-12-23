@@ -1,3 +1,29 @@
+body{
+  background-color: #fff;
+}
+
+p{
+  color: black;
+}
+
+h1{
+  color: black;
+}
+
+h3{
+  color: black;
+}
+
+ul{
+  list-style: none;
+  color: grey;
+}
+
+li{
+  list-style: none;
+  color: grey;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -123,7 +149,7 @@
     display: flex;
     padding: 6px 12px;
     align-items: center;
-    gap: 8px;
+    gap: 18px;
     text-decoration: none;
     transition: box-shadow 0.3s;
 
@@ -143,6 +169,8 @@
 
     li {
       flex: 1 1 calc(50% - 8px);
+      display: flex;
+      gap: 10px;
     }
 
     a {
